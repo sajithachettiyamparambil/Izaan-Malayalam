@@ -1,0 +1,138 @@
+.extra-learning {
+  padding: 20px;
+  color: #344054;
+}
+
+.extra-learning h2 {
+  color: #7c3aed;
+  margin-bottom: 16px;
+}
+
+.extra-learning h3 {
+  color: #db2777;
+  margin-bottom: 12px;
+}
+
+.extra-section {
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 20px;
+  margin-bottom: 22px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.07);
+}
+
+.letter-examples {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(145px, 1fr));
+  gap: 14px;
+}
+
+.letter-example-card {
+  border-radius: 16px;
+  padding: 14px;
+  text-align: center;
+  background: #f5f3ff;
+  border: 2px solid #ddd6fe;
+}
+
+.example-picture {
+  font-size: 38px;
+  display: block;
+  margin-bottom: 8px;
+}
+
+.example-word {
+  font-size: 20px;
+  font-weight: 700;
+  color: #6d28d9;
+}
+
+.extra-button {
+  border: none;
+  border-radius: 12px;
+  padding: 11px 18px;
+  background: #7c3aed;
+  color: white;
+  font-weight: 700;
+  cursor: pointer;
+  margin: 5px;
+}
+
+.extra-button:hover {
+  background: #6d28d9;
+}
+
+.extra-input,
+.extra-textarea {
+  width: 100%;
+  padding: 13px;
+  border: 2px solid #ddd6fe;
+  border-radius: 12px;
+  font-size: 17px;
+  margin: 10px 0;
+  box-sizing: border-box;
+}
+
+.extra-textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+.dictation-card,
+.opposite-card,
+.sentence-card,
+.diary-card,
+.picture-card {
+  background: #fdf2f8;
+  border: 2px solid #fbcfe8;
+  border-radius: 16px;
+  padding: 16px;
+  margin: 12px 0;
+}
+
+.opposite-card {
+  background: #eff6ff;
+  border-color: #bfdbfe;
+}
+
+.sentence-card {
+  background: #ecfdf5;
+  border-color: #a7f3d0;
+}
+
+.diary-card {
+  background: #fffbeb;
+  border-color: #fde68a;
+}
+
+.picture-card {
+  background: #f0f9ff;
+  border-color: #bae6fd;
+}
+
+.picture-emoji {
+  font-size: 65px;
+  text-align: center;
+  padding: 18px;
+}
+
+.extra-feedback {
+  font-weight: 700;
+  margin-top: 10px;
+}
+
+@media (max-width: 600px) {
+  .extra-learning {
+    padding: 10px;
+  }
+
+  .extra-section {
+    padding: 14px;
+  }
+
+  .letter-examples {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.picture-art-image { display: block; width: 100%; max-width: 620px; height: 340px; object-fit: contain; margin: 12px auto; border-radius: 18px; background: #fff; box-shadow: 0 4px 14px rgba(0,0,0,0.12); }
